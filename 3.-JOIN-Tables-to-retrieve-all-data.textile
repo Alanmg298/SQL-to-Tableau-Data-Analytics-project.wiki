@@ -1,0 +1,28 @@
+This JOIN will retrieve a single table made out of my fact table and my dimension table 
+---------------------------------------------------------------------
+SELECT 
+    i.bg_info_id,
+    i."Title",
+    i."Geek Rating",
+    i."Avg rating",
+    i."Num of voters",
+    i."Price",
+    i."Year",
+    i."Complexity",
+    i."Min players",
+    i."Max players",
+    i."Min time",
+    i."Max time",
+    i."Age",
+    i."Type 1",
+    i."Type 2",
+    a."Artist 1", a."Artist 2", a."Artist 3", a."Artist 4", a."Artist 5",
+    d."Designer 1", d."Designer 2", d."Designer 3", d."Designer 4", d."Designer 5",
+    p."Publisher 1", p."Publisher 2", p."Publisher 3", p."Publisher 4", p."Publisher 5"
+FROM bg_info i
+LEFT JOIN bg_artists a ON i.bg_info_id = a.bg_info_id
+LEFT JOIN bg_designers d ON i.bg_info_id = d.bg_info_id
+LEFT JOIN bg_publishers p ON i.bg_info_id = p.bg_info_id;
+
+
+<img width="1606" height="882" alt="image" src="https://github.com/user-attachments/assets/0cfb8b01-6c3d-4a69-8752-ee4648199332" />
