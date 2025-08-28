@@ -6,3 +6,12 @@ Top 10 Games by Weighted Rating
 <img width="940" height="756" alt="image" src="https://github.com/user-attachments/assets/fc4d432c-47cd-428a-8805-5597a7478d86" />
 
 As a good practice, I like to call my measures with a distinctive "#" so that I can access them easily 
+
+I'm also adding an INDEX in the filter to make the TOP 10
+<img width="1022" height="755" alt="image" src="https://github.com/user-attachments/assets/dba46f52-2919-44ce-8a93-17ccb91aca87" />
+
+--------------------------------------------------
+Complexity vs Popularity Analysis
+<img width="1813" height="989" alt="image" src="https://github.com/user-attachments/assets/f3417fa9-ec98-40f2-8906-ea99913b7913" />
+This chart yields interesting data. First, one thing we can all deduce is that the more complex the game is, the less popular it is. Second. The largest cluster holds 329,767 voters with a complexity of 1. Thus, the less complex the game is, the more likeble is
+
