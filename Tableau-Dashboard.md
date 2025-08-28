@@ -15,3 +15,23 @@ Complexity vs Popularity Analysis
 <img width="1813" height="989" alt="image" src="https://github.com/user-attachments/assets/f3417fa9-ec98-40f2-8906-ea99913b7913" />
 This chart yields interesting data. First, one thing we can all deduce is that the more complex the game is, the less popular it is. Second. The largest cluster holds 329,767 voters with a complexity of 1. Thus, the less complex the game is, the more likeble is
 
+--------------------------------------------------
+Complexity vs Price Bubble Chart
+
+The complexity column ranges from NULL to 5 (with decimals like 1.3, 4.5, etc).
+We need to group them into whole number bins (1–5), excluding NULL. I created a bin to acomplish that 
+<img width="1813" height="989" alt="image" src="https://github.com/user-attachments/assets/b03ca0b3-97cf-49c0-9b38-dfe7b181f00f" />
+
+Insight:
+Higher complexity games (closer to 5) generally cost more, which is logical since they require more components, design, and are targeted at a niche audience. Meanwhile, casual games (Complexity 1–2) are cheaper and more popular
+
+
+
+--------------------------------------------------
+
+
+
+
+
+
+
