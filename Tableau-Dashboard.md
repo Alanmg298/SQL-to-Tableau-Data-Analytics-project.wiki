@@ -4,3 +4,5 @@ Top 10 Games by Weighted Rating
 
 * Now I'll create a Weighted formula to help us with that issue
 <img width="940" height="756" alt="image" src="https://github.com/user-attachments/assets/fc4d432c-47cd-428a-8805-5597a7478d86" />
+
+As a good practice, I like to call my measures with a distinctive "#" so that I can access them easily 
