@@ -13,13 +13,13 @@ I'm also adding an INDEX in the filter to make the TOP 10
 --------------------------------------------------
 Complexity vs Popularity Analysis
 <img width="1813" height="989" alt="image" src="https://github.com/user-attachments/assets/f3417fa9-ec98-40f2-8906-ea99913b7913" />
-This chart yields interesting data. First, one thing we can all deduce is that the more complex the game is, the less popular it is. Second. The largest cluster holds 329,767 voters with a complexity of 1. Thus, the less complex the game is, the more likeble is
+This chart yields interesting data. First, one thing we can all deduce is that the more complex a game is, the less popular it tends to be. Second. The largest cluster holds 329,767 voters with a complexity of 1. Thus, the less complex the game is, the more likely it is
 
 --------------------------------------------------
 Complexity vs Price Bubble Chart
 
 The complexity column ranges from NULL to 5 (with decimals like 1.3, 4.5, etc).
-We need to group them into whole number bins (1–5), excluding NULL. I created a bin to acomplish that 
+We need to group them into whole-number bins (1–5), excluding the NULL value. I created a bin to acomplish that 
 <img width="1813" height="989" alt="image" src="https://github.com/user-attachments/assets/b03ca0b3-97cf-49c0-9b38-dfe7b181f00f" />
 
 Insight:
@@ -29,12 +29,12 @@ Higher complexity games (closer to 5) generally cost more, which is logical sinc
 
 Complexity vs Price: Most Challenging & Costly Games (per Year)
 <img width="1813" height="989" alt="image" src="https://github.com/user-attachments/assets/b63fc340-7f27-4f40-866c-b74cb9c38fdd" />
-I added this visual, essencialy it's the same ad the previous but with the Year as another dimension to consider
+I added this visual, essentially it's the same as the previous but, with the Year as another dimension to consider
 
 --------------------------------------------------
 Voters Age
 
-for this visual I created a new measure called #Age groups
+For this visual, I created a new measure called #Age groups
 <img width="1880" height="853" alt="image" src="https://github.com/user-attachments/assets/b9467b80-ae1c-412e-a3d9-2780e88db766" />
 
 Here we can see that the largest group to participate in this ranking was Pre-Teens (9 to 12 years ald)
@@ -43,12 +43,12 @@ Here we can see that the largest group to participate in this ranking was Pre-Te
 
 Complexity vs. Playtime Category heatmap
 
-for this last visual let’s bin the Max time into categories 
+For this last visual, let’s bin the Max time into categories 
 <img width="1880" height="853" alt="image" src="https://github.com/user-attachments/assets/58051bb3-8f31-459b-92f1-9e7d15e09faa" />
 
 This #Measure will bin the categories by the duration of the game
 
-Then i'll be creating another bin for the compexity... i know i know, I already have a bin for it but this time, it will be a text bin
+Then I'll be creating another bin for the complexity... I know, I know, I already have a bin for it, but this time, it will be a text bin
 
 <img width="1880" height="853" alt="image" src="https://github.com/user-attachments/assets/fcec403e-fce1-460b-a492-55772bcbb26f" />
 
