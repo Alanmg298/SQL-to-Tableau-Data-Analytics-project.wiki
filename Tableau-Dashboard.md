@@ -53,8 +53,13 @@ Then I'll be creating another bin for the complexity... I know, I know, I alread
 <img width="1880" height="853" alt="image" src="https://github.com/user-attachments/assets/fcec403e-fce1-460b-a492-55772bcbb26f" />
 
 
+And that's it! 
+
+This is the end result
+<img width="1880" height="1074" alt="image" src="https://github.com/user-attachments/assets/1f37c6c5-5df8-4cd5-b342-40e5c985c156" />
 
 
+Feel free to check it out in https://public.tableau.com/app/profile/alan.garcia2259/viz/Board_games_17564896179710/BoardGamesDashboard?publish=yes
 
 
 
