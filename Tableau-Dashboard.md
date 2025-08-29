@@ -27,7 +27,33 @@ Higher complexity games (closer to 5) generally cost more, which is logical sinc
 
 
 
+Complexity vs Price: Most Challenging & Costly Games (per Year)
+<img width="1813" height="989" alt="image" src="https://github.com/user-attachments/assets/b63fc340-7f27-4f40-866c-b74cb9c38fdd" />
+I added this visual, essencialy it's the same ad the previous but with the Year as another dimension to consider
+
 --------------------------------------------------
+Voters Age
+
+for this visual I created a new measure called #Age groups
+<img width="1880" height="853" alt="image" src="https://github.com/user-attachments/assets/b9467b80-ae1c-412e-a3d9-2780e88db766" />
+
+Here we can see that the largest group to participate in this ranking was Pre-Teens (9 to 12 years ald)
+
+--------------------------------------------------
+
+Complexity vs. Playtime Category heatmap
+
+for this last visual let’s bin the Max time into categories 
+<img width="1880" height="853" alt="image" src="https://github.com/user-attachments/assets/58051bb3-8f31-459b-92f1-9e7d15e09faa" />
+
+This #Measure will bin the categories by the duration of the game
+
+Then i'll be creating another bin for the compexity... i know i know, I already have a bin for it but this time, it will be a text bin
+
+<img width="1880" height="853" alt="image" src="https://github.com/user-attachments/assets/fcec403e-fce1-460b-a492-55772bcbb26f" />
+
+
+
 
 
 
